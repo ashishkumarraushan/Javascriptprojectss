@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  width: 80%;
+  margin: 0 auto;
+  background-color: rgb(42, 230, 167);
+ 
+ 
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;   /* Horizontal center */
+    align-items: center;       /* Vertical center */
+
+    background-color: #f4f4f4;
+    background-image: url("abstract-cybersecurity-concept-design.jpg")
+}
+
+.checkbox {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #b91313;
+}
+.container {
+    background-color: #07b833;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    color: #000000;
+    text-decoration: wavy;
+}
